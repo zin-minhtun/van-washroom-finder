@@ -1,0 +1,16 @@
+{
+  "name": "van-washroom-finder",
+  "version": "1.0.0",
+  "description": "Vancouver Washroom Finder - Full stack application",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix express && npm install --legacy-peer-deps --prefix react",
+    "import-data": "npm run import-data --prefix express",
+    "start:express": "npm start --prefix express",
+    "start:react": "npm start --prefix react"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+

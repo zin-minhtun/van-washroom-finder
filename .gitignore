@@ -1,0 +1,16 @@
+express/node_modules/
+react/node_modules/
+.parcel-cache/
+
+# Database files
+express/data.db
+express/data.db-shm
+express/data.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+**/.DS_Store
+
