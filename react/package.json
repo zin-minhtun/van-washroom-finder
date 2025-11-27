@@ -4,7 +4,8 @@
   "description": "",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npx parcel watch --no-hmr src/index.js --dist-dir ../express/public"
+    "dev": "npx parcel watch src/index.js --dist-dir ../express/public",
+    "start": "npx parcel build src/index.js --dist-dir ../express/public"
   },
   "keywords": [],
   "author": "",
